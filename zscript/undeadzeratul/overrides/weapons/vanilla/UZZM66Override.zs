@@ -49,6 +49,10 @@ class UZZM66Override : BaseWeaponStatusOverride {
         return clamp(amount % 100, 0, magCapacity);
     }
 
+    override int GetMagCapacity(HDWeapon wpn, HDMagAmmo mag) {
+        return magCapacity;
+    }
+
     override int GetAmmoCounter(HDWeapon wpn, HDMagAmmo mag) {
         int magAmt = GetMagAmount(GetMagRounds(wpn));
 

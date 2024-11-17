@@ -28,10 +28,6 @@ class UZSlayerOverride : BaseWeaponStatusOverride {
         return wpn.weaponStatus[2];
     }
 
-    override int GetMagCapacity(HDWeapon wpn, HDMagAmmo mag) {
-        return wpn.weaponStatus[5];
-    }
-
     override int GetSideSaddleRounds(HDWeapon wpn) {
         return wpn.weaponStatus[3];
     }
