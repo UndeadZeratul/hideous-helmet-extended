@@ -1,9 +1,9 @@
-class UZScopelesBossRifleOverride : UZBossRifleOverride {
+class UZHexaScopelesBossRifleOverride : UZBossRifleOverride {
     
     override void Init(HCStatusbar sb) {
         super.Init(sb);
 
-        weaponName = 'NoScopeBoss';
+        weaponName = 'HexaNoScopeBoss';
     }
 
     override bool ShouldDrawWeaponZoom(HDWeapon wpn) {
