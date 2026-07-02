@@ -194,7 +194,7 @@ class UZWoundCounter : HUDElement {
 
     private string buildWoundCounter(HCStatusbar sb, int openWounds, int patchedWounds, int sealedWounds) {
 
-        string text = "\c[Gray]  0\c-";
+        string text = "\c[Gray]  0";
 
         if (openWounds > 0) text = "\c[Red]"..sb.FormatNumber(openWounds, 3);
 
