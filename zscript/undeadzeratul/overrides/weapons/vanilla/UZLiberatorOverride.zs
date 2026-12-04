@@ -36,11 +36,11 @@ class UZLiberatorOverride : BaseWeaponStatusOverride {
     }
 
     override int GetChamberedRounds(HDWeapon wpn) {
-        return wpn.weaponStatus[1];
+        return wpn.weaponStatus[3];
     }
 
     override int GetMagRounds(HDWeapon wpn) {
-        return wpn.weaponStatus[2];
+        return wpn.weaponStatus[4];
     }
 
     override int GetMagAmount(int amount) {
